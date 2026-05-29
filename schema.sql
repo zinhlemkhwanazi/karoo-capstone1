@@ -1,6 +1,6 @@
 
 -- schema.sql
--- Database schema for Karoo Organics (SQL Server 2022)
+-- Database schema for Karoo Organics Postgresql
 
 IF NOT EXISTS (SELECT 1 FROM sys.databases WHERE name = N'KarooOrganics')
 BEGIN
