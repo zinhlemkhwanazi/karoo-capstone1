@@ -17,7 +17,7 @@ This project delivers an automated **Q4 regional performance report** for **Karo
 ---
 
 ## Tech Stack
-- **Database:** MySQL Server 2022 (Windows Authentication)
+- **Database:** Postgresql 15
 - **Language:** Python 3.12.5
 - **Libraries:** pandas, pyodbc,SQLAlchemy
 - **Data Storage:** CSV (input & reporting)
@@ -65,7 +65,7 @@ This ensures the report can be regenerated on demand with no manual intervention
 ## Repository Structure
 
 ```text
-karoo-capstone1-Zuhayr/
+karoo-capstone1/
 │
 ├── schema.sql
 │   └── Database schema definitions (DDL)
